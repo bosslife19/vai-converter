@@ -1,9 +1,9 @@
 {
   "expo": {
-    "name": "Vai Converter",
-    "slug": "vai-converter",
+    "name": "Vai Convert",
+    "slug": "vai-convert",
     "version": "1.0.0",
-    "scheme": "vai-converter",
+    "scheme": "vai-convert",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "userInterfaceStyle": "dark",
