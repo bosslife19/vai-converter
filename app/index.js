@@ -35,6 +35,7 @@ export default function ConverterScreen() {
   const [inputValue, setInputValue]     = useState('');
   const [modalFor, setModalFor]         = useState(null); // 'from' | 'to' | null
 
+ 
   const swapScale = useSharedValue(1);
 
   const color    = CATEGORY_COLOR[selectedCat];

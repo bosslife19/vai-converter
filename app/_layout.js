@@ -51,7 +51,7 @@ export default function RootLayout() {
           },
         })}
       >
-        <Tabs.Screen name="index" options={{ title: 'Vai Converter' }} />
+        <Tabs.Screen name="index" options={{ title: 'Unit Converter' }} />
         <Tabs.Screen name="reference" options={{ title: 'Reference' }} />
       </Tabs>
     </>
